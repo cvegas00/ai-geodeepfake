@@ -72,7 +72,7 @@ data/
 └── fake/Beijing_style/    2016 generated tiles
 ```
 
-Results are written as CSV and JSON files to `results/`. `03_detector.py` prints the tables of the thesis: AUC / TPR (%) / FPR (%) by scenario and configuration, the p-values, and the robustness of GB+AE.
+Results are written as CSV and JSON files to `results/`.
 
 All runs use the CPU only. Reference machine: Intel i9-11950H, 32 GB RAM, Windows 11, Python 3.9.13. Approximate times on that machine:
 - `01_eda.py`: about 5 min
