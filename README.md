@@ -24,7 +24,6 @@ image ──► RGB 8 bits ──► grey ──► noise residual R = I − med
 **Validation.**
 - StratifiedGroupKFold(5) on spatial blocks of 4×4 tiles, repeated twice (10 partitions). A real Tacoma tile and its two generated versions always fall in the same block.
 - Inside each training partition, 20 % of the blocks are held out as validation; τ is fixed on them.
-- Differences between models are tested with the Nadeau–Bengio corrected t-test.
 
 **Scenarios.**
 - **1:** both generated styles in training and test.
